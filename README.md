@@ -87,17 +87,17 @@ PROGRESS REPORT
 | Name | Title | Fund | Twitter | LinkedIn |
 |---|---|---|---|---|
 | Marc Andreessen | Co-Founder, GP | a16z | — | yes |
-| Ben Horowitz | Co-Founder, GP | a16z | @bhorowitz | yes |
-| Justine Moore | Partner | a16z | @venturetwins | yes |
-| Pete Flint | General Partner | NFX | @peteflint | yes |
-| Morgan Beller | General Partner | NFX | @beller | yes |
-| Semil Shah | Venture Partner | Lightspeed | @semil | yes |
-| Michael Mignano | Partner | Lightspeed | @mignano | yes |
-| Nnamdi Iregbulem | Partner | Lightspeed | @whoisnnamdi | yes |
-| Brad Flora | Group Partner | Y Combinator | @bradflora | yes |
-| Stella Garber | Angel / CEO, Hoop | — | @startupstella | yes |
-| Bocar Dia | Partner | Forum Ventures | @mrbocs | yes |
-| Guru Chahal | Partner | Lightspeed | @guruchahal | yes |
+| Ben Horowitz | Co-Founder, GP | a16z | yes | yes |
+| Justine Moore | Partner | a16z | yes | yes |
+| Pete Flint | General Partner | NFX | yes | yes |
+| Morgan Beller | General Partner | NFX | yes | yes |
+| Semil Shah | Venture Partner | Lightspeed | yes | yes |
+| Michael Mignano | Partner | Lightspeed | yes | yes |
+| Nnamdi Iregbulem | Partner | Lightspeed | yes | yes |
+| Brad Flora | Group Partner | Y Combinator | yes | yes |
+| Stella Garber | Angel / CEO, Hoop | — | yes | yes |
+| Bocar Dia | Partner | Forum Ventures | yes | yes |
+| Guru Chahal | Partner | Lightspeed | yes | yes |
 
 ---
 
